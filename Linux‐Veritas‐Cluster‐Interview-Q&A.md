@@ -88,6 +88,6 @@ Linux with HA Veritas Cluster Management Interview Questions and Answers:
 * In the troubleshooting is there any incident tht happened in Vertias before? 
 
 Serves on premise, moving some app on cloud. Do BAU and project.
-Handle SG and Malaysia servers, and OCBC entities. 
+Handle SG and Malaysia servers, and in-house banking entities. 
 Most servers in VMware infrastructure, handle A-Z on Linux related matters
 Cluster in bank:  pacemaker, SWIFT, Veritas
