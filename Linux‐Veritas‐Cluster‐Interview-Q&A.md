@@ -16,18 +16,22 @@ Linux with HA Veritas Cluster Management Interview Questions and Answers:
 4) How do you perform the OS patching?
 
    **Ans:** As standard process of OS patching will confirm downtime/mainteance window and follow by below steps:
-      a) Initially review Qualys/Nessus report and for mannal patch update downlod necessary packages from Redhat Public Repository through 
+     
+    a) Initially review Qualys/Nessus report and for **manual patch update download necessary packages** from Redhat Public Repository through 
          "https://access.redhat.com"
-        Another method through Offline Repo patch --> Sync packages to Repo server and make sure all client server connected to base repo 
+        **Another method Offline Repo patch** --> Sync packages to Repo server and make sure all client server connected to base repo 
         server.
-        Reference: https://github.com/skramki/linux-patching-playbook/blob/master/RHEL8-create-offline-repo
+
+       https://github.com/skramki/linux-patching-playbook/blob/master/RHEL8-create-offline-repo
 
     b) Ensure prior backup are in place. VM will goes with Snapshot and Physcial Server Veritas Netbackup disk level will be in place with 
        incremental module.
     c) During maintenance window trigger command "yum update -y or dnf update -y", then reboot the servers and make sure back to operational.
 
-    If work on ansible playbook earlier, explain the steps with below reference
-    Reference for Ansible patch playbook: https://github.com/skramki/linux-patching-playbook/blob/master/main.yml
+    If work on ansible playbook earlier, explain the steps with below
+
+    https://github.com/skramki/linux-patching-playbook/blob/master/main.yml
+
 
 5) Have you done OS upgrade for RedHat? How do you perform it? Have you done it through command line interface? Done CLI? 
 
@@ -35,7 +39,7 @@ Linux with HA Veritas Cluster Management Interview Questions and Answers:
         As part of in-place upgrade plan initial steps, perform pre-upgrade tasks, then initial upgrade procedure and post-upgrade steps for 
         cleanup action.
 
-   **Reference:** https://github.com/skramki/linux-patching-playbook/blob/master/RHEL7to8-upgrade-Example
+   **Reference:** --> https://github.com/skramki/linux-patching-playbook/blob/master/RHEL7to8-upgrade-Example
 
 6) What is the worst scenario you have encounter and how do you solve it for Network and OS part
 
@@ -51,7 +55,7 @@ Linux with HA Veritas Cluster Management Interview Questions and Answers:
       
       Your initramfs file is regenerated and you can now start your OS without any errors.
 
-      Reference --> https://www.redhat.com/sysadmin/linux-kernel-panic
+      **Reference** --> https://www.redhat.com/sysadmin/linux-kernel-panic
 
     **b) End user complaints application inaccessible:**
       There could be multiple reason cause of application layer outage like
